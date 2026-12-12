@@ -1,1 +1,399 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#0A0A1A"/><meta name="description" content="Matheus Maciel — Fullstack Developer | React, Node.js, TypeScript | From Brazil to the world"/><meta property="og:title" content="Matheus Maciel — Fullstack Developer"/><meta property="og:description" content="Building real-world solutions with clean code. From Brazil to the world."/><meta property="og:type" content="website"/><meta property="og:url" content="https://matheusmelchiades.github.io"/><link rel="apple-touch-icon" href="/logo192.png"/><link rel="manifest" href="/manifest.json"/><title>Matheus Maciel — Fullstack Developer</title><link href="/static/css/main.361a1399.chunk.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script>!function(e){function t(t){for(var n,i,l=t[0],a=t[1],f=t[2],p=0,s=[];p<l.length;p++)i=l[p],Object.prototype.hasOwnProperty.call(o,i)&&o[i]&&s.push(o[i][0]),o[i]=0;for(n in a)Object.prototype.hasOwnProperty.call(a,n)&&(e[n]=a[n]);for(c&&c(t);s.length;)s.shift()();return u.push.apply(u,f||[]),r()}function r(){for(var e,t=0;t<u.length;t++){for(var r=u[t],n=!0,l=1;l<r.length;l++){var a=r[l];0!==o[a]&&(n=!1)}n&&(u.splice(t--,1),e=i(i.s=r[0]))}return e}var n={},o={1:0},u=[];function i(t){if(n[t])return n[t].exports;var r=n[t]={i:t,l:!1,exports:{}};return e[t].call(r.exports,r,r.exports,i),r.l=!0,r.exports}i.m=e,i.c=n,i.d=function(e,t,r){i.o(e,t)||Object.defineProperty(e,t,{enumerable:!0,get:r})},i.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},i.t=function(e,t){if(1&t&&(e=i(e)),8&t)return e;if(4&t&&"object"==typeof e&&e&&e.__esModule)return e;var r=Object.create(null);if(i.r(r),Object.defineProperty(r,"default",{enumerable:!0,value:e}),2&t&&"string"!=typeof e)for(var n in e)i.d(r,n,function(t){return e[t]}.bind(null,n));return r},i.n=function(e){var t=e&&e.__esModule?function(){return e.default}:function(){return e};return i.d(t,"a",t),t},i.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},i.p="/";var l=this["webpackJsonpmatheusmelchiades.github.io"]=this["webpackJsonpmatheusmelchiades.github.io"]||[],a=l.push.bind(l);l.push=t,l=l.slice();for(var f=0;f<l.length;f++)t(l[f]);var c=a;r()}([])</script><script src="/static/js/2.bc5d5ec5.chunk.js"></script><script src="/static/js/main.e5135fcf.chunk.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matheus Maciel — Fullstack Developer</title>
+<meta name="claude:search" content="A surf portfolio for a fullstack developer. It opens on an illustrated Indonesian reef wave, a turquoise barrel in front of a jungle headland, that the visitor surfs by moving the mouse, then a rack of surfboards where each board is a project and opens its own page behind a rolling wave. Experience, stack and contact follow on deep sea teal, in English and Portuguese.">
+<meta name="description" content="Matheus Maciel, fullstack developer: TypeScript, Node.js, React. Projects, experience and contact.">
+<meta property="og:title" content="Matheus Maciel — Fullstack Developer">
+<meta property="og:description" content="TypeScript, Node.js and React. Projects, experience and contact.">
+<meta property="og:image" content="https://matheusmelchiades.github.io/og-image.png">
+<meta property="og:url" content="https://matheusmelchiades.github.io/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://matheusmelchiades.github.io/">
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D3640">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE   a surfer who ships: confident, warm, clear for a recruiter in 30 seconds
+   IDEA    a session at sunset: paddle past the waves, pick a board from the quiver, ride it
+   PICTURE an Indonesian reef barrel you surf with the mouse, parallax wave layers carrying you into deep water, a rack of surfboards
+   COLOUR+TYPE  deep sea #0D3640, teal #02A9B1, sand, one sunset orange; Archivo wide and heavy for titles
+   LAYOUT  full-screen hero, then single strong sections; projects open as their own page behind a wave */
+:root{--deep:#0D3640;--deeper:#082830;--teal:#02A9B1;--foam:#EAF6F4;--sand:#F3E6CF;--sun:#FF6D33;--sky:#91B8F1;--ink:#0B2229;--mut:#A7C4C6;--line:rgba(234,246,244,.16);--pad:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--deep);color:var(--foam);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-stretch:125%;font-weight:850;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5.4vw,64px)}
+.in{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(64px,9vw,120px) 0}
+.kick{color:var(--teal);font-weight:700;font-size:15px;margin:0 0 12px}
+.lead{color:var(--mut);font-size:18px;max-width:58ch;margin:16px 0 0}
+/* bar */
+.bar{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .3s}
+.bar.solid{background:rgba(8,40,48,.88);backdrop-filter:blur(8px)}
+.bar .in{display:flex;align-items:center;gap:14px;min-height:64px;max-width:none}
+.mono{width:44px;height:44px;display:block;flex:none;border-radius:50%}.mono img{width:100%;height:100%;display:block}
+.bar{color:var(--ink)}.bar.solid{color:var(--foam)}
+.bar nav{display:none;gap:4px;margin-left:12px}
+.bar nav a{text-decoration:none;font-weight:700;padding:10px 12px;border-radius:8px}
+.bar nav a:hover{background:rgba(255,255,255,.14)}
+.lang{margin-left:auto;display:flex;gap:4px}
+.lang button{min-width:44px;min-height:44px;border-radius:8px;border:2px solid currentColor;background:none;color:inherit;font:700 13px Archivo,sans-serif;cursor:pointer;opacity:.55}
+.lang button[aria-pressed=true]{opacity:1}
+@media(min-width:820px){.bar nav{display:flex}}
+/* hero */
+.hero{position:relative;height:100svh;min-height:600px;max-height:1100px;overflow:hidden;background:#F6D9B0;color:var(--ink)}
+#sea{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:crosshair;touch-action:pan-y}
+.hero .txt{position:absolute;left:0;right:0;top:clamp(84px,11vh,130px)}
+.hero h1{font-size:clamp(46px,8vw,116px);letter-spacing:-.015em;max-width:11ch}
+.role{font-weight:800;font-stretch:112%;font-size:clamp(17px,1.8vw,22px);margin:18px 0 0}
+.intro{max-width:52ch;font-size:clamp(16px,1.5vw,18px);margin:8px 0 0;font-weight:500}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--ink);font-size:16px}
+.btn.p{background:var(--ink);color:var(--sand)}.btn.p:hover{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.btn.g:hover{background:rgba(11,34,41,.1)}
+.avail{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-weight:700;font-size:14px;background:rgba(255,255,255,.55);padding:6px 12px;border-radius:999px}
+.avail i{width:9px;height:9px;border-radius:50%;background:#1E9E6A;box-shadow:0 0 0 4px rgba(30,158,106,.2)}
+.layers{position:absolute;left:0;right:0;bottom:-2px;height:min(13vh,110px);pointer-events:none}
+.whint{position:absolute;right:max(5vw,20px);bottom:calc(min(13vh,110px) + 14px);z-index:2;font-weight:800;font-size:14px;color:var(--foam);background:rgba(8,40,48,.6);padding:8px 14px;border-radius:999px;transition:opacity .6s;pointer-events:none}
+.layers svg{position:absolute;left:-6%;width:112%;bottom:0;height:100%}
+/* quiver */
+.rack{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:clamp(12px,2vw,28px);margin-top:44px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 4px 8px;scrollbar-width:none}
+.rack::-webkit-scrollbar{display:none}
+.bd{scroll-snap-align:center;background:none;border:0;color:inherit;font:inherit;text-align:center;cursor:pointer;padding:0 0 8px;display:flex;flex-direction:column;align-items:center;perspective:700px}
+.bd .shape{height:clamp(300px,42vw,440px);display:flex;align-items:flex-end;justify-content:center;width:100%}
+.bd svg{height:var(--h);width:auto;overflow:visible;animation:bob 4s ease-in-out infinite;animation-delay:var(--d);transition:transform .45s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 18px 0 rgba(0,0,0,.18))}
+.bd:hover svg,.bd:focus-visible svg{transform:rotateX(14deg) rotateZ(-7deg) translateY(-16px)}
+@keyframes bob{50%{translate:0 -10px;rotate:1.5deg}}
+.bd b{display:block;font-stretch:118%;font-weight:850;font-size:21px;margin-top:22px}
+.bd small{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+.bd .st{display:inline-block;margin-top:8px;font-size:12px;font-weight:800;color:var(--ink);background:var(--teal);border-radius:999px;padding:2px 10px}
+.rn{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.rn button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:none;color:var(--foam);font-size:20px;cursor:pointer}
+@media(min-width:1100px){.rn{display:none}.rack{overflow:visible}}
+.hint{color:var(--mut);font-size:14px;margin-top:6px}
+/* experience */
+.exp{background:var(--deeper)}
+.jobs{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+.jobs li{display:grid;grid-template-columns:1fr;gap:6px 32px;padding:26px 0;border-bottom:1px solid var(--line);position:relative}
+.jobs h3{font-size:clamp(26px,3.4vw,40px)}
+.jobs .r{font-weight:800;color:var(--sand)}
+.jobs .t{color:var(--teal);font-weight:700;font-size:15px;white-space:nowrap}
+.jobs p{margin:0;color:var(--mut);max-width:62ch}
+@media(min-width:820px){.jobs li{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.jobs .d{grid-column:2;grid-row:1/4}}
+/* about */
+.about .grid{display:grid;gap:40px;margin-top:36px}
+@media(min-width:900px){.about .grid{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+.about p{font-size:clamp(18px,1.7vw,21px);margin:0 0 18px;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.stat{display:flex;gap:28px;margin-bottom:26px}
+.stat b{display:block;font-stretch:125%;font-weight:900;font-size:44px;line-height:1;color:var(--sand)}
+.stat span{color:var(--mut);font-size:14px}
+/* contact */
+.contact{background:var(--sand);color:var(--ink);position:relative}
+.contact .top{position:absolute;left:0;right:0;top:-1px;height:70px;width:100%}
+.contact .in{padding-top:clamp(90px,12vw,150px);padding-bottom:40px}
+.contact h2{font-size:clamp(46px,9vw,120px)}
+.contact .lead{color:#3E5359}
+.mail{display:inline-block;margin-top:28px;font-stretch:115%;font-weight:850;font-size:clamp(20px,3.4vw,40px);text-decoration-color:var(--sun);text-decoration-thickness:4px;text-underline-offset:8px;overflow-wrap:anywhere}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.links .btn{border-color:var(--ink)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:70px;padding-top:20px;border-top:1.5px solid rgba(11,34,41,.18);font-size:14px;color:#3E5359}
+/* project page */
+#pp{position:fixed;inset:0;z-index:40;background:var(--deeper);overflow-y:auto;overscroll-behavior:contain}
+#pp[hidden]{display:none}
+.pp-in{max-width:1240px;margin:0 auto;padding:88px var(--pad) 60px;display:grid;gap:36px}
+@media(min-width:900px){.pp-in{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:center;min-height:100svh}}
+.pp-board{display:flex;justify-content:center}.pp-board svg{height:min(60vh,520px);width:auto;rotate:-12deg;animation:bob 5s ease-in-out infinite}
+@media(max-width:899px){.pp-board svg{height:260px;rotate:78deg}}
+.pp h2{font-size:clamp(44px,7vw,96px)}
+.pp .k{color:var(--teal);font-weight:800;margin:0 0 10px}
+.pp p.d{font-size:clamp(18px,1.8vw,22px);max-width:52ch;margin:18px 0 0}
+.pp .chips{margin-top:22px}
+.pp .ctas .btn{border-color:var(--foam);color:var(--foam)}
+.pp .ctas .btn.p{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.pp-bar{position:fixed;top:0;left:0;right:0;z-index:41;display:flex;justify-content:space-between;align-items:center;padding:10px var(--pad);background:rgba(8,40,48,.9)}
+.pp-bar button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:none;color:var(--foam);font:800 15px Archivo,sans-serif;cursor:pointer}
+#wave{position:fixed;inset:0;width:100%;height:100%;z-index:50;pointer-events:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="bar" id="bar"><div class="in">
+  <a class="mono" href="#top" aria-label="Matheus Maciel, home"><img src="favicon.svg" alt="" width="44" height="44"></a>
+  <nav aria-label="Sections"><a href="#projects" data-i="n1">Projects</a><a href="#experience" data-i="n2">Experience</a><a href="#about" data-i="n3">About</a><a href="#contact" data-i="n4">Contact</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="pt">PT</button></div>
+</div></header>
+
+<main id="top">
+<section class="hero" aria-label="Intro">
+  <canvas id="sea" aria-hidden="true"></canvas>
+  <div class="txt"><div class="in">
+    <h1>Matheus Maciel</h1>
+    <p class="role" data-i="role">Fullstack developer · Surfer</p>
+    <p class="intro" data-i="intro">I build web products and backend services with TypeScript, Node.js and React. When the code ships, I paddle out.</p>
+    <div class="ctas"><a class="btn p" href="#projects" data-i="cta1">See projects</a><a class="btn g" href="#contact" data-i="cta2">Get in touch</a></div>
+    <span class="avail"><i></i><span data-i="avail">Open to remote roles</span></span>
+  </div></div>
+  <span class="whint" id="hint" data-i="hint">Move your mouse to surf the wave</span>
+  <div class="layers" aria-hidden="true"><svg id="plx" viewBox="0 0 1200 300" preserveAspectRatio="none"></svg></div>
+</section>
+
+<section class="sec" id="projects"><div class="in">
+  <p class="kick" data-i="k1">The quiver</p>
+  <h2 data-i="h1">Projects</h2>
+  <p class="lead" data-i="l1">Every board is something I built. Pick one to ride it.</p>
+  <div class="rack" id="rack"></div>
+  <div class="rn"><button id="rp" aria-label="Previous project">←</button><button id="rnx" aria-label="Next project">→</button></div>
+</div></section>
+
+<section class="sec exp" id="experience"><div class="in">
+  <p class="kick" data-i="k2">Since June 2020</p>
+  <h2 data-i="h2">Experience</h2>
+  <ol class="jobs" id="jobs"></ol>
+</div></section>
+
+<section class="sec about" id="about"><div class="in">
+  <p class="kick" data-i="k3">Off the board</p>
+  <h2 data-i="h3">About</h2>
+  <div class="grid">
+    <div><p data-i="a1"></p><p data-i="a2"></p></div>
+    <div><div class="stat"><div><b>6+</b><span data-i="yrs">years shipping</span></div><div><b>5</b><span data-i="cos">companies</span></div></div><ul class="chips" id="stack"></ul></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact">
+  <svg class="top" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path id="shore" fill="#0D3640" d=""/></svg>
+  <div class="in">
+    <h2 data-i="c_t">Let's talk.</h2>
+    <p class="lead" data-i="c_p">I'm open to remote roles and interesting projects. Email is the fastest way to reach me.</p>
+    <a class="mail" href="mailto:matheusmmelchiades@gmail.com">matheusmmelchiades@gmail.com</a>
+    <div class="links"><a class="btn" href="https://github.com/matheusmelchiades" target="_blank" rel="noopener">GitHub</a><a class="btn" href="https://www.linkedin.com/in/matheus-maciel-developer" target="_blank" rel="noopener">LinkedIn</a></div>
+    <div class="foot"><span>© 2026 Matheus Maciel</span><span data-i="tag">Don't trust the rumors. See for yourself.</span></div>
+  </div>
+</section>
+</main>
+
+<div id="pp" class="pp" hidden role="dialog" aria-modal="true" aria-labelledby="ppt">
+  <div class="pp-bar"><button id="ppb" data-i="back">← All boards</button><button id="ppn" data-i="next">Next board →</button></div>
+  <div class="pp-in"><div class="pp-board" id="ppbd"></div><div>
+    <p class="k" id="ppk"></p><h2 id="ppt"></h2><p class="d" id="ppd"></p><ul class="chips" id="pps"></ul><div class="ctas" id="ppl"></div>
+  </div></div>
+</div>
+<svg id="wave" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path id="w1" fill="#EAF6F4" d=""/><path id="w2" fill="#02A9B1" d=""/></svg>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const P=[
+{id:'applytide',n:"ApplyTide",h:"https://github.com/matheusmelchiades/applytide",st:{en:"Active",pt:"Ativo"},k:{en:"AI agent · MCP server",pt:"Agente de IA · servidor MCP"},
+ en:"An AI job-search agent and its control app. The agent applies and tracks every application through an MCP server, and hands off to me only when it needs a human.",
+ pt:"Um agente de IA para busca de emprego e o app que o controla. O agente se candidata e acompanha cada vaga por um servidor MCP, e só me chama quando precisa de uma pessoa.",t:["Next.js","TypeScript","Firestore","MCP"],
+ b:{c:'#FF6D33',s:'#0B2229',h:420,w:118,f:'short'}},
+{id:'cutline',n:"Cutline",h:"https://github.com/matheusmelchiades/cutline",live:"http://cutline.surf",st:{en:"Live",pt:"No ar"},k:{en:"Surf · WSL rankings",pt:"Surf · ranking WSL"},
+ en:"Ranking and cut-line scenarios for the World Surf League. Pick results and see who stays on tour.",
+ pt:"Cenários de classificação e corte da World Surf League. Escolha resultados e veja quem fica no circuito.",t:["TypeScript","React"],
+ b:{c:'#F3E6CF',s:'#02A9B1',h:380,w:140,f:'fish'}},
+{id:'fundb',n:"FunDB",h:"https://github.com/matheusmelchiades/fundb",k:{en:"Database · Rust",pt:"Banco de dados · Rust"},
+ en:"An experimental database written in Rust that speaks the PostgreSQL wire protocol.",pt:"Um banco de dados experimental em Rust que fala o protocolo de rede do PostgreSQL.",t:["Rust","PostgreSQL protocol"],
+ b:{c:'#02A9B1',s:'#F3E6CF',h:440,w:112,f:'gun'}},
+{id:'drowsiness',n:"Drowsiness Detection",h:"https://github.com/matheusmelchiades/drowsiness-detection",k:{en:"Computer vision",pt:"Visão computacional"},
+ en:"Real-time drowsiness detection from a webcam, using facial landmarks to track eye closure.",pt:"Detecção de sonolência em tempo real pela webcam, usando pontos faciais para medir o fechamento dos olhos.",t:["Python","OpenCV","dlib"],
+ b:{c:'#91B8F1',s:'#0B2229',h:400,w:126,f:'short'}},
+{id:'chess',n:"Chess Game",h:"https://github.com/matheusmelchiades/chess-game",k:{en:"Game · vanilla JS",pt:"Jogo · JS puro"},
+ en:"A playable chess game in vanilla JavaScript: board state, move validation and game rules without a framework.",pt:"Um jogo de xadrez jogável em JavaScript puro: estado do tabuleiro, validação de jogadas e regras sem framework.",t:["JavaScript","HTML","CSS"],
+ b:{c:'#EAF6F4',s:'#FF6D33',h:470,w:136,f:'long'}}];
+const J=[
+{c:"bolttech",s:"Sep 2022",e:"",r:{en:"Software Developer",pt:"Desenvolvedor de Software"},en:"Microservices for a global insurance platform, in a distributed team, using Python, Go, PHP, Node.js and TypeScript.",pt:"Microsserviços para uma plataforma global de seguros, num time distribuído, com Python, Go, PHP, Node.js e TypeScript."},
+{c:"T10",s:"Mar 2022",e:"Feb 2023",r:{en:"Technical Lead",pt:"Tech Lead"},en:"Led the web JavaScript team, across Node.js services and React front ends.",pt:"Liderei o time de JavaScript web, entre serviços Node.js e front ends em React."},
+{c:"3778",s:"Sep 2021",e:"Apr 2022",r:{en:"Software Engineer",pt:"Engenheiro de Software"},en:"Data integration services that standardise health data across platforms.",pt:"Serviços de integração de dados que padronizam dados de saúde entre plataformas."},
+{c:"Phi",s:"Oct 2020",e:"Sep 2021",r:{en:"Software Developer",pt:"Desenvolvedor de Software"},en:"Fintech products built as microservices across several business domains.",pt:"Produtos de fintech construídos como microsserviços em vários domínios de negócio."},
+{c:"Vortigo",s:"Jun 2020",e:"Oct 2020",r:{en:"Web Developer",pt:"Desenvolvedor Web"},en:"Features for a digital investment portfolio, working closely with the UI/UX team.",pt:"Funcionalidades para uma carteira digital de investimentos, junto com o time de UI/UX."}];
+const STACK=["TypeScript","JavaScript","Node.js","React","Next.js","Python","Go","PostgreSQL","MongoDB","Firestore","Docker","Vercel","React Native","Electron","MCP"];
+const TX={
+en:{n1:"Projects",n2:"Experience",n3:"About",n4:"Contact",role:"Fullstack developer · Surfer",intro:"I build web products and backend services with TypeScript, Node.js and React. When the code ships, I paddle out.",cta1:"See projects",cta2:"Get in touch",avail:"Open to remote roles",
+k1:"The quiver",h1:"Projects",l1:"Every board is something I built. Pick one to ride it.",k2:"Since June 2020",h2:"Experience",k3:"Off the board",h3:"About",yrs:"years shipping",cos:"companies",now:"Present",
+a1:"I'm a fullstack developer from Brazil, working remotely. Since June 2020 I've built products in fintech, insurtech and healthtech.",
+a2:"Most of my work is TypeScript on Node.js and React, with Python and Go when a service needs it. Out of hours I'm in the water, and some of that ends up in code: Cutline is a World Surf League ranking calculator.",
+c_t:"Let's talk.",c_p:"I'm open to remote roles and interesting projects. Email is the fastest way to reach me.",tag:"Don't trust the rumors. See for yourself.",back:"← All boards",next:"Next board →",live:"Open live",code:"View code",hint:"Move your mouse to surf the wave"},
+pt:{n1:"Projetos",n2:"Experiência",n3:"Sobre",n4:"Contato",role:"Dev fullstack · Surfista",intro:"Construo produtos web e serviços de backend com TypeScript, Node.js e React. Quando o código vai pro ar, eu caio no mar.",cta1:"Ver projetos",cta2:"Falar comigo",avail:"Aberto a vagas remotas",
+k1:"O quiver",h1:"Projetos",l1:"Cada prancha é algo que eu construí. Escolha uma para surfar.",k2:"Desde junho de 2020",h2:"Experiência",k3:"Fora da prancha",h3:"Sobre",yrs:"anos entregando",cos:"empresas",now:"Atual",
+a1:"Sou desenvolvedor fullstack brasileiro e trabalho remoto. Desde junho de 2020 construo produtos em fintech, insurtech e healthtech.",
+a2:"A maior parte do meu trabalho é TypeScript com Node.js e React, com Python e Go quando o serviço pede. Fora do expediente estou na água, e parte disso vira código: o Cutline é uma calculadora do ranking da World Surf League.",
+c_t:"Vamos conversar.",c_p:"Estou aberto a vagas remotas e projetos interessantes. Email é o jeito mais rápido de falar comigo.",tag:"Não confie nos rumores. Veja você mesmo.",back:"← Todas as pranchas",next:"Próxima prancha →",live:"Abrir no ar",code:"Ver código",hint:"Mexa o mouse para surfar a onda"}};
+const PTm={Jan:"jan",Feb:"fev",Mar:"mar",Apr:"abr",May:"mai",Jun:"jun",Jul:"jul",Aug:"ago",Sep:"set",Oct:"out",Nov:"nov",Dec:"dez"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let L='en';const mo=d=>L==='pt'?d.replace(/^\w{3}/,m=>PTm[m]):d;
+
+/* surfboard drawing */
+function board(b,label){const w=b.w/2,h=b.h/2;let o;
+  if(b.f==='fish')o=`M0 ${-h} C${w*1.05} ${-h*.7} ${w*1.1} ${h*.45} ${w*.55} ${h} L${w*.12} ${h*.86} L0 ${h*.78} L${-w*.12} ${h*.86} L${-w*.55} ${h} C${-w*1.1} ${h*.45} ${-w*1.05} ${-h*.7} 0 ${-h}Z`;
+  else if(b.f==='gun')o=`M0 ${-h} C${w*.7} ${-h*.6} ${w*1.05} ${h*.1} ${w*.3} ${h} Q0 ${h*1.03} ${-w*.3} ${h} C${-w*1.05} ${h*.1} ${-w*.7} ${-h*.6} 0 ${-h}Z`;
+  else if(b.f==='long')o=`M0 ${-h} C${w*1.05} ${-h*.96} ${w} ${-h*.5} ${w} 0 C${w} ${h*.6} ${w*.75} ${h} 0 ${h} C${-w*.75} ${h} ${-w} ${h*.6} ${-w} 0 C${-w} ${-h*.5} ${-w*1.05} ${-h*.96} 0 ${-h}Z`;
+  else o=`M0 ${-h} C${w*.95} ${-h*.75} ${w*1.08} ${h*.3} ${w*.45} ${h} L${-w*.45} ${h} C${-w*1.08} ${h*.3} ${-w*.95} ${-h*.75} 0 ${-h}Z`;
+  const id='c'+Math.random().toString(36).slice(2,7);
+  return `<svg viewBox="${-w-6} ${-h-6} ${b.w+12} ${b.h+12}" style="--h:${b.h*.9}px" aria-hidden="true"><defs><clipPath id="${id}"><path d="${o}"/></clipPath></defs>
+  <path d="${o}" fill="${b.c}"/><g clip-path="url(#${id})"><rect x="${-w-6}" y="${h*.18}" width="${b.w+12}" height="${h*.16}" fill="${b.s}"/><rect x="${-w-6}" y="${h*.4}" width="${b.w+12}" height="${h*.05}" fill="${b.s}"/>
+  <path d="${o}" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="8"/></g>
+  <line x1="0" y1="${-h+8}" x2="0" y2="${h-10}" stroke="rgba(0,0,0,.28)" stroke-width="2"/>
+  <text transform="rotate(-90)" x="${h*.3}" y="${-7}" text-anchor="middle" dominant-baseline="middle" font-family="Archivo" font-stretch="125%" font-weight="900" font-size="${Math.min(24,b.w*.19,b.h*.5/(label.length*.82)).toFixed(1)}" fill="#0B2229" opacity=".85">${esc(label)}</text>
+  <path d="M${-w*.18} ${h*.72} L0 ${h*.95} L${w*.18} ${h*.72}Z" fill="rgba(0,0,0,.35)"/></svg>`}
+
+function render(l){L=l;const T=TX[l];document.documentElement.lang=l==='pt'?'pt-BR':'en';
+  document.querySelectorAll('[data-i]').forEach(e=>{if(T[e.dataset.i])e.textContent=T[e.dataset.i]});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  document.getElementById('rack').innerHTML=P.map((p,i)=>`<button class="bd" data-p="${p.id}" style="--d:${-i*.8}s" aria-label="${esc(p.n)}: ${esc(p.k[l])}"><span class="shape">${board(p.b,p.n)}</span><b>${esc(p.n)}</b><small>${esc(p.k[l])}</small>${p.st?`<span class="st">${esc(p.st[l])}</span>`:''}</button>`).join('');
+  document.getElementById('jobs').innerHTML=J.map(j=>`<li><h3>${esc(j.c)}</h3><span class="r">${esc(j.r[l])}</span><span class="t">${mo(j.s)} — ${j.e?mo(j.e):T.now}</span><p class="d">${esc(j[l])}</p></li>`).join('');
+  document.getElementById('stack').innerHTML=STACK.map(s=>`<li>${esc(s)}</li>`).join('');
+  try{localStorage.setItem('lang',l)}catch(e){}
+  if(cur)fill(cur)}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>render(b.dataset.l)));
+
+/* project page + wave transition */
+const pp=document.getElementById('pp'),w1=document.getElementById('w1'),w2=document.getElementById('w2');let cur=null,busy=false,lastFocus=null;
+function fill(id){const p=P.find(x=>x.id===id);if(!p)return;const T=TX[L];cur=id;
+  document.getElementById('ppbd').innerHTML=board(p.b,p.n);document.getElementById('ppk').textContent=p.k[L]+(p.st?' · '+p.st[L]:'');
+  document.getElementById('ppt').textContent=p.n;document.getElementById('ppd').textContent=p[L];
+  document.getElementById('pps').innerHTML=p.t.map(s=>`<li>${esc(s)}</li>`).join('');
+  document.getElementById('ppl').innerHTML=(p.live?`<a class="btn p" href="${p.live}" target="_blank" rel="noopener">${T.live} ↗</a>`:'')+`<a class="btn${p.live?'':' p'}" href="${p.h}" target="_blank" rel="noopener">${T.code} ↗</a>`}
+const edge=(y,ph,a)=>{let d='';for(let x=0;x<=100;x+=4)d+=` L${x} ${(y+Math.sin(x*.12+ph)*a).toFixed(2)}`;return d};
+function sweep(mid){if(RM){mid();return}busy=true;const t0=performance.now(),D=1300;let done=false;
+  const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+  const f=ts=>{const k=Math.min(1,(ts-t0)/D);
+    const draw=(el,lag)=>{const q=Math.min(1,Math.max(0,(k-lag)/(1-.12)));
+      if(q<.5){const y=110-ease(q*2)*125;el.setAttribute('d',`M0 110${edge(y,q*9,3)} L100 110Z`)}
+      else{const y=110-ease((q-.5)*2)*125;let d='M0 -10 L100 -10';for(let x=100;x>=0;x-=4)d+=` L${x} ${(y+Math.sin(x*.12+q*9)*3).toFixed(2)}`;el.setAttribute('d',d+'Z')}};
+    draw(w1,0);draw(w2,.12);
+    if(k>=.56&&!done){done=true;mid()}
+    if(k<1)requestAnimationFrame(f);else{w1.setAttribute('d','');w2.setAttribute('d','');busy=false}};requestAnimationFrame(f)}
+function open(id,anim=true){if(busy)return;const go=()=>{fill(id);pp.hidden=false;pp.scrollTop=0;document.body.style.overflow='hidden';document.getElementById('ppb').focus({preventScroll:true});if(location.hash!=='#p-'+id)history.replaceState(null,'','#p-'+id)};lastFocus=document.activeElement;anim?sweep(go):go()}
+function close(){if(busy)return;sweep(()=>{pp.hidden=true;cur=null;document.body.style.overflow='';history.replaceState(null,'',location.pathname+location.search);const b=document.querySelector(`.bd[data-p="${lastId}"]`);if(b)b.focus({preventScroll:true})})}
+let lastId='';
+document.getElementById('rack').addEventListener('click',e=>{const b=e.target.closest('.bd');if(b){lastId=b.dataset.p;open(b.dataset.p)}});
+document.getElementById('ppb').addEventListener('click',close);
+document.getElementById('ppn').addEventListener('click',()=>{const i=P.findIndex(p=>p.id===cur);lastId=P[(i+1)%P.length].id;if(!busy)sweep(()=>{fill(lastId);pp.scrollTop=0;history.replaceState(null,'','#p-'+lastId)})});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!pp.hidden)close()});
+const rack=document.getElementById('rack');const step=d=>rack.scrollBy({left:d*rack.clientWidth*.8,behavior:RM?'auto':'smooth'});
+document.getElementById('rp').addEventListener('click',()=>step(-1));document.getElementById('rnx').addEventListener('click',()=>step(1));
+rack.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+/* Indonesian reef wave you can surf */
+const cv=document.getElementById('sea'),cx=cv.getContext('2d'),hero=document.querySelector('.hero'),hint=document.getElementById('hint');
+let W=0,H=0,T=0,HM=0,C=0,R=0,DPR=1;
+const sst=x=>x<=0?0:x>=1?1:x*x*(3-2*x);
+function fit(){DPR=Math.min(devicePixelRatio,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0);
+  const tb=document.querySelector('.hero .txt').getBoundingClientRect().bottom-hero.getBoundingClientRect().top;
+  const lay=document.querySelector('.layers').clientHeight;
+  T=H-lay*.55;HM=Math.max(110,Math.min(T-tb-30,H*.42,W*.5));C=W*(W<700?.12:.2);R=HM*.95}
+const wvRO=new ResizeObserver(fit);wvRO.observe(cv);wvRO.observe(document.querySelector('.hero .txt'));if(document.fonts)document.fonts.ready.then(fit);
+/* wave height along x */
+const hh=(x,t)=>{const d=(x-C)/(W*.62);return HM*(x<C?Math.max(.25,.62-(C-x)/(W*.6)):(.3+.7*Math.exp(-d*d*2.2)))*(1+Math.sin(x*.012-t*.9)*.025)};
+const lipY=(x,t)=>T-hh(x,t);
+/* jungle headland, built once per size */
+let jungle=null,jw=0,jh=0;
+function buildJungle(){jw=W;jh=H;const o=document.createElement('canvas');o.width=W*DPR;o.height=H*DPR;const g=o.getContext('2d');g.setTransform(DPR,0,0,DPR,0,0);
+  const hz=T-HM*.72;let s=7;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+  const hill=(x0,x1,top,col)=>{g.fillStyle=col;g.beginPath();g.moveTo(x0,hz+2);for(let x=x0;x<=x1;x+=8){const k=(x-x0)/(x1-x0);g.lineTo(x,hz-top*Math.sin(Math.PI*Math.min(1,k*1.1))*(0.85+rnd()*.15))}g.lineTo(x1,hz+2);g.fill()};
+  hill(W*.02,W*.3,HM*.18,'#6FA79A');
+  hill(W*.55,W*1.05,HM*.55,'#2F7A55');hill(W*.68,W*1.08,HM*.38,'#1E5F40');
+  const palm=(x,y,hgt,col)=>{g.strokeStyle=col;g.lineWidth=Math.max(2,hgt*.05);g.lineCap='round';g.beginPath();g.moveTo(x,y);g.quadraticCurveTo(x+hgt*.15,y-hgt*.5,x+hgt*.05,y-hgt);g.stroke();
+    const tx=x+hgt*.05,ty=y-hgt;g.lineWidth=Math.max(1.5,hgt*.035);for(let a=0;a<7;a++){const an=-Math.PI*.95+a*Math.PI/6.5;g.beginPath();g.moveTo(tx,ty);g.quadraticCurveTo(tx+Math.cos(an)*hgt*.3,ty+Math.sin(an)*hgt*.3-hgt*.08,tx+Math.cos(an)*hgt*.42,ty+Math.sin(an)*hgt*.42+hgt*.12);g.stroke()}};
+  for(let i=0;i<9;i++){const x=W*(.6+i*.05)+rnd()*20;palm(x,hz-HM*.28*(1-Math.abs(i-4)/6),HM*(.22+rnd()*.12),'#15462F')}
+  jungle=o}
+/* surfer state */
+let sx=0,sy=0,vx=0,vy=0,ang=0,f=.5,tx=0,tf=.5,lastMove=-1e9,ptr=false,barrel=0;
+const spray=[],white=[];for(let i=0;i<140;i++)white.push({x:Math.random(),y:Math.random(),r:.4+Math.random()*.6,p:Math.random()*6.28});
+hero.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;setT(e)});
+hero.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;setT(e)});
+function setT(e){const q=cv.getBoundingClientRect();const x=e.clientX-q.left,y=e.clientY-q.top;tx=x;const h=hh(Math.max(C,x),0);tf=(T-y)/h;lastMove=performance.now();ptr=true}
+function surfer(g,x,y,a,s){g.save();g.translate(x,y);g.rotate(a);
+  g.fillStyle='#FF6D33';g.beginPath();g.ellipse(0,0,26*s,5*s,0,0,6.283);g.fill();g.fillStyle='rgba(0,0,0,.25)';g.fillRect(-22*s,-1*s,44*s,1.5*s);
+  g.strokeStyle='#0B2229';g.lineCap='round';g.lineJoin='round';g.lineWidth=4.2*s;
+  g.beginPath();g.moveTo(-11*s,-3*s);g.lineTo(-6*s,-15*s);g.lineTo(2*s,-22*s);g.moveTo(10*s,-3*s);g.lineTo(9*s,-13*s);g.lineTo(2*s,-22*s);g.stroke();
+  g.strokeStyle='#F3E6CF';g.lineWidth=6*s;g.beginPath();g.moveTo(2*s,-22*s);g.lineTo(-2*s,-36*s);g.stroke();
+  g.strokeStyle='#0B2229';g.lineWidth=3.4*s;g.beginPath();g.moveTo(-1*s,-33*s);g.lineTo(-16*s,-27*s);g.lineTo(-24*s,-31*s);g.moveTo(-1*s,-33*s);g.lineTo(12*s,-30*s);g.lineTo(20*s,-24*s);g.stroke();
+  g.fillStyle='#0B2229';g.beginPath();g.arc(-3*s,-43*s,5.2*s,0,6.283);g.fill();g.restore()}
+let last=0;
+function draw(ts){const t=ts/1000,dt=Math.min(.05,(ts-last)/1000||.016);last=ts;if(!W)return;
+  if(!jungle||jw!==W||jh!==H)buildJungle();
+  const g=cx,hz=T-HM*.72;
+  /* sky and far sea */
+  let gr=g.createLinearGradient(0,0,0,hz);gr.addColorStop(0,'#8FD0EA');gr.addColorStop(.7,'#CFEBEF');gr.addColorStop(1,'#FFE6C2');g.fillStyle=gr;g.fillRect(0,0,W,hz+1);
+  const sg=g.createRadialGradient(W*.86,hz-HM*.7,0,W*.86,hz-HM*.7,HM*1.4);sg.addColorStop(0,'rgba(255,240,200,.9)');sg.addColorStop(1,'rgba(255,240,200,0)');g.fillStyle=sg;g.fillRect(0,0,W,hz);
+  g.drawImage(jungle,0,0,W,H);
+  gr=g.createLinearGradient(0,hz,0,T);gr.addColorStop(0,'#3CB8B4');gr.addColorStop(1,'#1D8E93');g.fillStyle=gr;g.fillRect(0,hz,W,T-hz+2);
+  /* face */
+  gr=g.createLinearGradient(0,T-HM,0,T);gr.addColorStop(0,'#5FE3D2');gr.addColorStop(.35,'#22B9B0');gr.addColorStop(.75,'#0E7F86');gr.addColorStop(1,'#0A5C66');
+  g.fillStyle=gr;g.beginPath();g.moveTo(C+R*.62,T);for(let x=C+R*.62;x<=W+10;x+=6)g.lineTo(x,lipY(x,t));g.lineTo(W+10,T);g.closePath();g.fill();
+  /* light through the lip */
+  g.save();g.clip();g.fillStyle='rgba(180,255,240,.22)';g.beginPath();for(let x=C;x<=W+10;x+=6)g.lineTo(x,lipY(x,t)+hh(x,t)*.12);for(let x=W+10;x>=C;x-=6)g.lineTo(x,lipY(x,t)-2);g.fill();
+  /* streaks drawn up the face */
+  g.strokeStyle='rgba(255,255,255,.16)';g.lineWidth=1.4;for(let i=0;i<14;i++){const s=((i/14)+t*.12)%1;g.beginPath();const x0=C+R*.5+((i*97)%140);for(let x=x0;x<=W;x+=10){const y=T-s*hh(x,t)+Math.sin(x*.03+i)*2;x===x0?g.moveTo(x,y):g.lineTo(x,y)}g.stroke()}
+  g.restore();
+  /* wall under the lip */
+  {const lx0=C+R*.95,ly0=lipY(lx0,t);g.fillStyle=gr;g.beginPath();g.moveTo(lx0,ly0+HM*.04);g.bezierCurveTo(C+R*.35,T-HM*1.16,C-R*.15,T-HM*.95,C-R*.22,T-HM*.12);g.lineTo(C-R*.22,T);g.lineTo(lx0,T);g.closePath();g.fill()}
+  /* barrel mouth */
+  const bx=C+R*.2,by=T-HM*.46;gr=g.createRadialGradient(bx-R*.1,by,R*.05,bx,by,R*.62);gr.addColorStop(0,'#063540');gr.addColorStop(.7,'#0A5560');gr.addColorStop(1,'rgba(10,92,102,0)');
+  g.fillStyle='#0E7F86';g.beginPath();g.ellipse(bx+R*.05,by+HM*.05,R*.58,HM*.45,0,0,6.283);g.fill();g.fillStyle=gr;g.beginPath();g.ellipse(bx,by,R*.6,HM*.47,0,0,6.283);g.fill();
+  /* surfer: follow target or autopilot */
+  const auto=!ptr||ts-lastMove>4000;if(auto){tx=C+R*.55+(W-C-R*.55)*.22*(1+Math.sin(t*.45));tf=.55+.25*Math.sin(t*1.25)}
+  const minX=C+R*.08,maxX=W*.92;const txc=Math.min(maxX,Math.max(minX,tx));const tfc=Math.min(.9,Math.max(.14,tf));
+  if(!sx){sx=txc;f=tfc;sy=T-f*hh(sx,t)}
+  const px=sx,py=sy;sx+=(txc-sx)*Math.min(1,dt*3.2);f+=(tfc-f)*Math.min(1,dt*3.6);sy=T-f*hh(sx,t);
+  vx=(sx-px)/dt;vy=(sy-py)/dt;const slope=(lipY(sx+4,t)-lipY(sx-4,t))/8;const ta=Math.atan2(vy*.5,Math.abs(vx)*.4+140)*.9+slope*.3;ang+=(ta-ang)*Math.min(1,dt*6);
+  if(Math.hypot(vx,vy)>140&&spray.length<70)for(let k=0;k<3;k++)spray.push({x:sx-Math.cos(ang)*20,y:sy-Math.sin(ang)*20,vx:-vx*.15-40+Math.random()*30,vy:-60-Math.random()*90,l:1});
+  const sc=Math.max(.75,Math.min(1.6,HM/165));surfer(g,sx,sy,ang,sc);
+  for(let i=spray.length-1;i>=0;i--){const p=spray[i];p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=260*dt;p.l-=dt*2.6;if(p.l<=0){spray.splice(i,1);continue}g.fillStyle=`rgba(255,255,255,${p.l*.85})`;g.beginPath();g.arc(p.x,p.y,1.4+2*p.l,0,6.283);g.fill()}
+  /* pitching lip, drawn over the barrel and surfer */
+  const lx=C+R*.95,ly=lipY(lx,t);g.lineCap='round';
+  g.strokeStyle='#3FD2C6';g.lineWidth=HM*.16;g.beginPath();g.moveTo(lx,ly+HM*.04);g.bezierCurveTo(C+R*.35,T-HM*1.16,C-R*.15,T-HM*.95,C-R*.22,T-HM*.12);g.stroke();
+  g.strokeStyle='rgba(235,255,250,.85)';g.lineWidth=HM*.05;g.beginPath();g.moveTo(lx,ly-HM*.02);g.bezierCurveTo(C+R*.35,T-HM*1.22,C-R*.2,T-HM*1.02,C-R*.3,T-HM*.2);g.stroke();
+  /* whitewater */
+  for(const w of white){const x=w.x*(C+R*.1)-R*.2,hw=hh(Math.max(0,x),t)*(.55+.45*Math.sin(w.p+t*2.2));const y=T-w.y*hw;g.fillStyle=`rgba(255,255,255,${.45+.45*Math.sin(w.p+t*3)**2})`;g.beginPath();g.arc(x+Math.sin(t*1.7+w.p)*6,y,(8+w.r*HM*.12),0,6.283);g.fill()}
+  g.fillStyle='rgba(255,255,255,.9)';for(let k=0;k<26;k++){const a=k/26,x=C-R*.25+Math.sin(k*3.1+t*4)*R*.18,y=T-HM*.1-((a+t*.8)%1)*HM*.9;g.globalAlpha=1-((a+t*.8)%1);g.beginPath();g.arc(x,y,3+((k*7)%5),0,6.283);g.fill()}g.globalAlpha=1;
+  /* lip feathering along the shoulder */
+  g.strokeStyle='rgba(255,255,255,.75)';g.lineWidth=2;g.beginPath();for(let x=lx;x<=W+10;x+=6){const y=lipY(x,t)-1+Math.sin(x*.08+t*5)*1.2;x===lx?g.moveTo(x,y):g.lineTo(x,y)}g.stroke();
+  /* reef water in front */
+  gr=g.createLinearGradient(0,T,0,H);gr.addColorStop(0,'#0E8A8E');gr.addColorStop(1,'#0D3640');g.fillStyle=gr;g.fillRect(0,T-1,W,H-T+1);
+  g.strokeStyle='rgba(255,255,255,.12)';g.lineWidth=1.5;for(let i=0;i<10;i++){const y=T+8+i*12,o=((t*60*(1+i*.2))+i*90)%W;g.beginPath();g.moveTo(W-o,y);g.lineTo(W-o+60+i*10,y);g.stroke()}
+  /* barrel badge */
+  const inB=sx<C+R*.55;barrel+=((inB?1:0)-barrel)*Math.min(1,dt*5);
+  if(barrel>.05){g.globalAlpha=barrel;g.font=`900 ${Math.round(18*sc+4)}px Archivo, sans-serif`;g.fillStyle='#FF6D33';g.textAlign='center';const bt=L==='pt'?'TUBO!':'BARREL!',bw=g.measureText(bt).width+24,byy=T-HM*1.2;g.fillStyle='#0B2229';g.beginPath();const bxx=Math.max(C+R*1.2,sx);g.roundRect(bxx-bw/2,byy-24*sc,bw,34*sc,17*sc);g.fill();g.fillStyle='#FF6D33';g.fillText(bt,bxx,byy);g.globalAlpha=1}
+  hint.style.opacity=auto?1:0}
+if(matchMedia('(pointer:coarse)').matches)TX.en.hint='Tap the wave to surf it',TX.pt.hint='Toque na onda para surfar';
+function loopW(ts){if(pp.hidden&&visW)draw(ts);if(!RM)requestAnimationFrame(loopW)}
+let visW=true;const wvIO=new IntersectionObserver(([en])=>visW=en.isIntersecting);wvIO.observe(cv);
+if(RM){fit();draw(4000)}else requestAnimationFrame(loopW);
+
+/* parallax layers */
+const plx=document.getElementById('plx');const LC=['#1C9A9C','#147C83','#0F5C66','#0D3640'];
+const wp=(y,a,f,ph)=>{let d=`M0 ${y}`;for(let x=0;x<=1200;x+=20)d+=` L${x} ${(y+Math.sin(x*f+ph)*a+Math.sin(x*f*2.3+ph*1.7)*a*.35).toFixed(1)}`;return d+' L1200 320 L0 320Z'};
+plx.innerHTML=LC.map((c,i)=>`<path fill="${c}" d="${wp(60+i*60,10+i*4,.006+i*.0015,i*1.3)}"/>`).join('');
+const pl=[...plx.children];let pmx=0,tpm=0;
+document.querySelector('.hero').addEventListener('pointermove',e=>tpm=(e.clientX/innerWidth-.5)*2);
+/* shore line at contact */
+let sd='M0 0 L1200 0 L1200 30';for(let x=1200;x>=0;x-=20)sd+=` L${x} ${(30+Math.sin(x*.012)*14+Math.sin(x*.031)*6).toFixed(1)}`;document.getElementById('shore').setAttribute('d',sd+'Z');
+
+const bar=document.getElementById('bar');
+function frame(ts){const s=ts/1000,y=scrollY;pmx+=(tpm-pmx)*.06;
+  pl.forEach((p,i)=>p.setAttribute('transform',`translate(${(pmx*(i+1)*-12+(RM?0:Math.sin(s*.6+i)*(8+i*5))).toFixed(1)} ${(-y*(.05+i*.07)*(i===3?0:1)).toFixed(1)})`));
+  if(!RM)requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+const onS=()=>bar.classList.toggle('solid',scrollY>innerHeight*.75);addEventListener('scroll',onS,{passive:true});onS();
+if(RM)addEventListener('scroll',()=>frame(0),{passive:true});
+
+let s0='en';try{s0=localStorage.getItem('lang')||(navigator.language.startsWith('pt')?'pt':'en')}catch(e){}render(s0);
+const hm=location.hash.match(/^#p-([\w-]+)$/);if(hm&&P.some(p=>p.id===hm[1])){lastId=hm[1];open(hm[1],false)}
+if('serviceWorker' in navigator)navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister())).catch(()=>{});
+}
+</script>
+</body>
+</html>

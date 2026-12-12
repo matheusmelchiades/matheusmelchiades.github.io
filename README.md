@@ -1,33 +1,35 @@
 # matheusmelchiades.github.io
 
-Personal portfolio website for Matheus Maciel, a Fullstack Developer specializing in React, Node.js, and TypeScript. This is the production build of a React application deployed to GitHub Pages.
+Personal portfolio of Matheus Maciel, fullstack developer (TypeScript, Node.js, React). Live at [matheusmelchiades.github.io](https://matheusmelchiades.github.io).
 
-## Tech Stack
+## What is here
 
-- **React** (Create React App)
-- **JavaScript / CSS**
-- **GitHub Pages** for hosting
-- **Service Worker** for offline support / PWA capabilities
-
-## Live Site
-
-[https://matheusmelchiades.github.io](https://matheusmelchiades.github.io)
-
-## Project Structure
-
-This repository contains the compiled production build:
+A static site with no build step. Everything ships as is from the root of `master` through GitHub Pages.
 
 ```
-index.html                # Main HTML entry point
-static/
-  css/                    # Compiled CSS bundles
-  js/                     # Compiled JavaScript bundles
-manifest.json             # PWA manifest
-service-worker.js         # Service worker for caching
-asset-manifest.json       # Webpack asset mapping
-favicon.ico               # Site favicon
+index.html             # The whole site: markup, styles and scripts (EN/PT)
+og-image.png           # Link preview image (1200x630)
+favicon.svg            # MM monogram
+apple-touch-icon.png   # Home-screen icon
+service-worker.js      # Removes the old Create React App service worker for returning visitors
+robots.txt
 ```
 
-## Deployment
+## Design
 
-This site is automatically served by GitHub Pages from the root of the `main` branch. To update the site, build the React source project and push the compiled output to this repository.
+Built on the **Matt Surf** design system:
+- **Hero:** an Indonesian reef wave drawn on canvas, which visitors surf with the mouse or by tapping.
+- **Projects:** a quiver of surfboards. Each one opens its project page behind a wave transition.
+- **Palette and type:** deep sea teal with one sunset orange, set in Archivo.
+
+Motion stops under `prefers-reduced-motion`.
+
+## Editing
+
+The content lives in arrays near the top of the script in `index.html`:
+- `P`: projects
+- `J`: jobs
+- `STACK`: stack chips
+- `TX`: UI text in English and Portuguese
+
+Change them and push to `master`.
