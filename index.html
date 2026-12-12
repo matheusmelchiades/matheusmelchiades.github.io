@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://matheusmelchiades.github.io/">
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0D3640">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
@@ -39,7 +39,7 @@ h2{font-size:clamp(34px,5.4vw,64px)}
 .bar{position:fixed;top:0;left:0;right:0;z-index:30;transition:background .3s}
 .bar.solid{background:rgba(8,40,48,.88);backdrop-filter:blur(8px)}
 .bar .in{display:flex;align-items:center;gap:14px;min-height:64px;max-width:none}
-.mono{width:42px;height:42px;border:2px solid currentColor;border-radius:10px;display:grid;place-items:center;font-weight:900;font-stretch:115%;text-decoration:none;flex:none}
+.mono{width:44px;height:44px;display:block;flex:none;border-radius:50%}.mono img{width:100%;height:100%;display:block}
 .bar{color:var(--ink)}.bar.solid{color:var(--foam)}
 .bar nav{display:none;gap:4px;margin-left:12px}
 .bar nav a{text-decoration:none;font-weight:700;padding:10px 12px;border-radius:8px}
@@ -128,7 +128,7 @@ h2{font-size:clamp(34px,5.4vw,64px)}
 </head>
 <body>
 <header class="bar" id="bar"><div class="in">
-  <a class="mono" href="#top" aria-label="Matheus Maciel, home">MM</a>
+  <a class="mono" href="#top" aria-label="Matheus Maciel, home"><img src="favicon.svg" alt="" width="44" height="44"></a>
   <nav aria-label="Sections"><a href="#projects" data-i="n1">Projects</a><a href="#experience" data-i="n2">Experience</a><a href="#about" data-i="n3">About</a><a href="#contact" data-i="n4">Contact</a></nav>
   <div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="pt">PT</button></div>
 </div></header>
